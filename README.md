@@ -64,4 +64,4 @@ java Main
 - Dynamic lists instead of fixed-size arrays (currently 20 items per type)
 
 ## 👤 Author
-**Samin**: [GitHub](https://github.com/SSSamin537) · [Email](mailto:shouten77@gmail.com)
+**Samin**: [GitHub](https://github.com/SSSamin537) · [Email](mailto:samin.sarker@gmail.com)
